@@ -1,0 +1,11 @@
+import streamlit as st
+st.title("Hello Guys ❤️❤️❤️")
+st.header("Welcome")
+# st.subheader('Here')
+st.text("I'm Chinni")
+# st.markdown("**Chinni**")
+st.text("Ela unnaru 😍")
+st.code("HWru all")
+st.button("click Here")
+st.balloons()
+st.snow()
